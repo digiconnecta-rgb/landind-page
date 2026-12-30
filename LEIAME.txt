@@ -1,0 +1,21 @@
+Landing page DigiAtende — opção 3 (funil e nichos)
+
+COMO SUBIR NO SEU PROVEDOR
+1. Acesse o painel do provedor (cPanel, Hostinger hPanel ou similar).
+2. Abra o Gerenciador de Arquivos e entre na pasta pública do domínio
+   (normalmente public_html).
+3. Envie o arquivo index.html desta pasta para dentro da public_html.
+   Se já existir um index.html lá, faça backup dele antes de substituir.
+4. Acesse seu domínio no navegador: a landing já deve abrir.
+   Se aparecer a página antiga, limpe o cache (Ctrl+F5) ou teste em aba anônima.
+
+SOBRE O ARQUIVO
+- É um único index.html autossuficiente: estilos, scripts, animações e imagens
+  estão dentro do próprio arquivo. Não precisa de banco de dados, PHP nem
+  outras pastas.
+- Funciona em qualquer hospedagem estática (cPanel, Hostinger, Vercel, Netlify etc.).
+
+OBSERVAÇÃO
+- Os botões de CTA ainda não apontam para um canal de contato oficial.
+  Quando definir o número/link oficial de atendimento, peça o ajuste e
+  gere um novo index.html, ou edite os links dos botões no arquivo.
